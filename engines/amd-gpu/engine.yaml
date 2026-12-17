@@ -13,10 +13,12 @@ devices:
     - type: gpu
       vendor-id: 0x1002
       microarchitecture: gfx1032
-    # The following microarchitecture is not compatible with this model
-    # - type: gpu
-    #   vendor-id: 0x1002
-    #   microarchitecture: gfx1152
+    - type: gpu
+      vendor-id: 0x1002
+      microarchitecture: gfx1150
+    - type: gpu
+      vendor-id: 0x1002
+      microarchitecture: gfx1152
 
 runtime: llamacpp-rocm
 
